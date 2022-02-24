@@ -6,4 +6,4 @@ Chart above from scubadada posted to Scuba Board.
 More info regarding the commercial history of these transmitters can be found at:
 https://scubaboard.com/community/threads/are-pressure-transmitters-compatible-across-brands.545962/
 
-This wiki has sections describing how to receive, record, decode/interpret, generate, and transmit the signal.
+**This wiki has sections describing how to receive, record, decode/interpret, generate, and transmit the signal.**
