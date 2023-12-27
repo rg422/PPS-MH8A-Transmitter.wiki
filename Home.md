@@ -2,7 +2,8 @@
 
 The compatible transmitters with this project are on the left
 
-![image](https://user-images.githubusercontent.com/29156386/155585977-8fedf799-914c-4fbc-a434-471d26b75095.png)
+![image](https://github.com/rg422/PPS-MH8A-Transmitter/assets/29156386/c3f9d379-d2eb-45e0-9f41-39d4f020cac5)
+
 
 Chart above from scubadada posted to Scuba Board.
 
